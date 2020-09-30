@@ -25,5 +25,4 @@ TBD
 TBD
 
 # Architecture
-TBD
-
+See the [Official Blockbench Plugins Documentation](https://documentation.blockbench.net/blockbench/) for an overview.
