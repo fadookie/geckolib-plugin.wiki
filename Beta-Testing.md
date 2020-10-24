@@ -1,4 +1,12 @@
-To install a beta build, you can use the githack URL provided to you (ex. https://rawcdn.githack.com/fadookie/geckolib-plugin/30e971d829202882fa11eb3c1e903eefcd3a286a/plugins/animation_utils.js )
+To install a beta build, you can use the githack URL provided to you. Current test URLs:
+
+# Installation Sources
+
+* For Blockbench 3.6 ("stable" alpha version): https://rawcdn.githack.com/fadookie/geckolib-plugin/30e971d829202882fa11eb3c1e903eefcd3a286a/plugins/animation_utils.js
+* For Blockbench 3.7 (experimental alpha version): https://rawcdn.githack.com/fadookie/geckolib-plugin/50a7fdc6a3d41a26d3f9e97e3c1875f24a1ce639/plugins/animation_utils.js
+  * Note that importing animations from 3.6 is broken in this version of the plugin due to a known issue with Blockbench
+
+# Instructions
 
 1. Close any GeckoLib project.
 
